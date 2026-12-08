@@ -1,0 +1,20 @@
+[project]
+name = "dbt-tut"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { email = "dheerajchoudhary2002@gmail.com" }
+]
+requires-python = ">=3.10"
+dependencies = [
+    "dbt-core>=1.12.8",
+    "dbt-databricks>=1.10.9",
+]
+
+[project.scripts]
+dbt-tut = "dbt_tut:main"
+
+[build-system]
+requires = ["uv_build>=0.10.8,<0.14.0"]
+build-backend = "uv_build"
